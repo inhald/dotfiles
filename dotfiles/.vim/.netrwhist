@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =5
+let g:netrw_dirhist_5='/home/dhilan/tpg_codebase/tpg/src/environments/gazebo'
+let g:netrw_dirhist_4='/home/dhilan/tpg_codebase/tpg/src/environments'
+let g:netrw_dirhist_3='/home/dhilan/tpg_codebase/tpg/src'
+let g:netrw_dirhist_2='/home/dhilan/tpg_codebase/tpg'
+let g:netrw_dirhist_1='/home/dhilan/tpg_codebase/tpg/src/environments/gazebo'
+let g:netrw_dirhist_0='/home/dhilan/tpg_codebase/tpg/src/environments'
+let g:netrw_dirhist_9='/home/dhilan/tpg_codebase/tpg/src'
+let g:netrw_dirhist_8='/home/dhilan/tpg_codebase/tpg'
+let g:netrw_dirhist_7='/home/dhilan/turtlebot4_ws/.git'
+let g:netrw_dirhist_6='/home/dhilan/research_summer25/LaTeX/research_notes'
